@@ -39,7 +39,7 @@
 \begin{document}
 \thispagestyle{plain}
 \noindent{\color{line}\footnotesize\bfseries PROBABILITY \quad / \quad ANALYSIS ON THE CUBE}\hfill
-{\footnotesize Preprint candidate \quad v1.0.2}\par
+{\footnotesize Preprint candidate \quad v1.0.3}\par
 \noindent{\color{line}\rule{\linewidth}{1pt}}
 \vspace{6pt}
 
@@ -179,7 +179,7 @@ We detail the order of the cuts. The entries in each table give sufficient condi
 In \(R_5\), \file{auditlow} gives \(10240\D_{10}\ge a^2(1-m)\) up to \(.225\). For \(m\le.72\) the first-level bound \(w\le.75\) and \file{high/HighTen} give \(1024\D_{10}\ge .1(1-a^2)\) from \(.99\) on. For \(.97\le a\le.99\), \file{upper/Upper/wide.py} gives \(256\D_{10}\ge.001\) if \(\D'_{10}\ge0\). Take a minimum on this closed interval, using the preceding value at the right endpoint. For \(m\ge.70\) use \file{near/verifyNear.py}, the two-slice bound in Appendix~\ref{app:end}. In particular its direct tenth-moment range includes \([.98,1]\). These tests and the first two rows of Lemma~\ref{gates} precede all the following exclusions.
 
 \paragraph{The first influence cut.}
-Sort only a largest-influence bit. In the resulting function \(m=I_*\). The two-slice argument below requires monotonicity only in the distinguished bit and requires that its first coefficient be largest. It applies under these two hypotheses irrespective of how the function was obtained. Its negative slice and the complement of its positive slice have the same density \(d=(1-m)/2\), and their sum is at most one. Their difference carries the tail coefficient vector, of mass \(V=w-m^2\). If \(m\in[.60,.70]\), remove the three-bit neighbourhood. In particular \(s_3\le1.25\) by \eqref{maj} below. At an interior minimum of \(G\) on \([.225,.99]\) use \file{out/G}, \file{mid/ProofMid}, \file{near/ends/vends.py}, cut at \(.4,.90\). They give respectively \(H\ge.0001,H\ge.001,G\ge10^{-5}\). Both endpoints use direct tenth-moment bounds and Lemma~\ref{contact}.
+Sort only a largest-influence bit. In the resulting function \(m=I_*\). The two-slice argument below requires monotonicity only in the distinguished bit and requires that its first coefficient be largest. It applies under these two hypotheses irrespective of how the function was obtained. Its negative slice and the complement of its positive slice have the same density \(d=(1-m)/2\), and their sum is at most one. Their difference carries the tail coefficient vector, of mass \(V=w-m^2\). Lemma~\ref{lem:slice} in Appendix~\ref{app:end} bounds the first-level mass of each slice by \(.4285d\) for \(.60\le m\le.70\), and by \(.441d\) for \(.58\le m\le.60\). The two bounds use different density intervals. If \(m\in[.60,.70]\), remove the three-bit neighbourhood. In particular \(s_3\le1.25\) by \eqref{maj} below. At an interior minimum of \(G\) on \([.225,.99]\) use \file{out/G}, \file{mid/ProofMid}, \file{near/ends/vends.py}, cut at \(.4,.90\). They give respectively \(H\ge.0001,H\ge.001,G\ge10^{-5}\). Both endpoints use direct tenth-moment bounds and Lemma~\ref{contact}.
 
 For \(m\in[.50,.60]\), first exclude the seven old cores on this same function. The support calculation in \file{cap/Middle} gives the following bounds. The stationary tests use \file{out/G} and \file{GSharp} up to \(.425\), then the indicated middle tests, and the two-slice bounds of \file{near/ends} from \(.70\) on. All tests give at least \(H\ge.0001\).
 \begin{center}\small
@@ -879,7 +879,7 @@ For \(x<p\), induct on the number of bits. The rarer indicator has mean \(u=x/2\
 Indeed \(z\log(z/p)+(1-z)\log((1-z)/q)-(z-p)^2/(kpq)\) has minima zero at \(p,q\). Its derivative is \(\log(z/(1-z))-(2z-1)\log R/(q-p)\), with the required signs by the series of \(\operatorname{artanh}\). A zero slice contributes zero by continuity. This completes the induction, starting with constant functions.
 
 \section{Endpoint and two-slice calculations}\label{app:end}
-We record the analytic inputs that connect the first five outer tests to the cube. Throughout this appendix \(r=a^2\) and \(\delta=(1-m)/2\).
+We record the analytic inputs that connect the endpoint and first-influence tests to the cube. Throughout this appendix \(r=a^2\) and \(\delta=(1-m)/2\).
 
 \paragraph{An upper bound on \(w\).}
 If \(m\le.72\), then \(w\le.75\). For \(m\le.50\) use the cosine argument in Corollary~\ref{ninth}, which depends only on the first-level projection. Otherwise write \(g=u+X_1v,\ A=L-mX_1\). We have \(\E u^2\le1-m,\ |c_i|\le1-m\) for \(i>1\). If \(w>.75\), then \(\E(A-u)^2<(m-.5)^2\). Use
@@ -932,26 +932,309 @@ Use Gaussian moment domination by expansion on the first level and factor the op
 \paragraph{Jobs 5--7.}
 At high correlation, the first-level bound feeds a weighted constraint on the second and fourth levels. Job 5 also uses the loss in the edge trapezoid estimate at each hinge, and a cubic test against \(L\). The derivations and the infinite-degree check are in the high-correlation part of the accompanying calculation notes. Job 6 uses ordinary values at the right endpoint and the stationary row elsewhere as in Section~\ref{sec:reduction}.
 
-For job 7 put \(K=T_a k,\ V=T_a l,\ P=qK+p(1-V),\ Q=pK+q(1-V)\). Both \(k,l\) may equal one. For an indicator \(b\) of mean \(\delta\le.16\), the first-level mass is at most \(A\delta,\ A=.412\). Indeed normalize its first projection \(J\) to variance one, write the original mass as \(u>0\), and set \(Z=|b(X)-b(-X)|,\ d=\E Z\le2\delta\). Then
+For job 7 put \(K=T_a k,\ V=T_a l,\ P=qK+p(1-V),\ Q=pK+q(1-V)\). This estimate does not require \(kl=0\). For an indicator \(b\) of mean \(\delta\le.16\), the first-level mass is at most \(A\delta,\ A=.412\). Indeed normalize its first projection \(J\) to variance one, write the original mass as \(u>0\), and set \(Z=|b(X)-b(-X)|,\ d=\E Z\le2\delta\). Then
 \[
  2\sqrt u\le\E Z|J|,\qquad
  4u\le d(d+\sqrt{2d(1-d)})
 \]
-by \(\E J^4\le3\). This suffices through \(\delta=.11\). Otherwise if \(u>A\delta\), each coefficient of \(J\) is at most \(\delta/\sqrt u<5/8\) in absolute value. In the product for \(\E\cos(2.8J)\) at most three factors can be negative, since the squared angles sum to \(7.84\). Their angles have magnitudes in \([1.57,1.75]\), so each such cosine is at least \(-.18\). If the product is positive it is at most
+by Cauchy--Schwarz, first on \(Z|J|\) and then on the covariance of \(Z,J^2\), since \(\E J^4\le3\). For \(0<\delta\le.11\), use \(d\le2\delta\) and monotonicity up to \(d=.22\) to get \(u/\delta\le\delta+\sqrt{\delta(1-2\delta)}<.412\). Otherwise if \(u>A\delta\), each coefficient of \(J\) is at most \(\delta/\sqrt u<5/8\) in absolute value. In the product for \(\E\cos(2.8J)\) at most three factors can be negative, since the squared angles sum to \(7.84\). Their angles have magnitudes in \([1.57,1.75]\), so \(-\cos z\le z-\pi/2<.18\) there. For the positive factors use \(\cos z\le e^{-z^2/2}\) on \([0,\pi/2)\). If the product is positive it is at most
 \(\max(e^{-3.92},.18^2e^{-(7.84-2(1.75)^2)/2})<.02\).
-The scalar test \file{level.py} gives
+The function \file{level()} in \file{near/near10.py} checks
 \[
  Z|J|\le-.074+.2373J^2+.0876\cos(2.8J)+1.087 Z .
 \]
 On \([0,5]\) use the degree-34 lower Taylor estimate and Bernstein subdivision, and beyond five use the quadratic alone with cosine replaced by \(-1\). The expected upper bound is below \(2\sqrt{A\delta}\) by concavity and the endpoints \(.11,.16\), a contradiction.
 
-For \(Y=T_a b\), Parseval gives
+For \(\delta=0\) the slices vanish. For \(\delta>0\) and \(Y=T_a b\), Parseval gives
 \begin{align*}
  \E(Y^2-rbY)/\delta&\le(1-r)\delta+Ar(1-a),\\
  \E(Y^2-abY)/\delta&\le(1-a)\delta,\\
  \E Y^2/\delta&\le (1-r^2)\delta+r^2+A(r-r^2).
 \end{align*}
 Only level one can contribute positively beyond the constant in the first inequality, and no positive level can do so in the second. Forward hypercontractivity gives \(\E K^{10}/\delta\le\delta^{9(1-r)/(1+9r)}\). In \file{near10.py} a spatial majorant for \(512(P^{10}+Q^{10}-p^{10}-q^{10})\) combines an affine function of \(k,l,K,V\), the three quadratic forms for each slice and \(K^{10}\). All non-affine multipliers are nonnegative. Check by joint Bernstein subdivision, then substitute the bounds above. After division by \(\delta\) the upper bound is convex in \(\log\delta\), with zero reciprocal term on the interval reaching zero. For \(L_0=\log(1/\delta)>1.8\) the sign of the second derivative in \(a\) of the hypercontractive bound is that of \(1+(180L_0-18)r-243r^2>0\), so upper chords suffice. This yields \(1024\D_{10}\ge\delta(1-a)/100\) for \(\delta\le.08,\ a\ge.225\) and for \(\delta\le.15,\ a\ge.98\). For \(.08\le\delta\le.15\) on \([.225,.98]\), the remaining tests in job 7 apply to the sum of the two mixed powers of \(P,Q\). The derivative price vanishes at the two outside endpoints. At an interior minimum of \(G\) its derivative row cancels in expectation. These tests give \(G\ge10^{-5}\).
+
+\subsection*{The slice estimates beyond the near-coordinate range}
+\label{sec:slice}
+The preceding estimate with \(A=.412\) was used only up to density
+\(.16\). The middle tests in Section~\ref{sec:reduction} need other
+constants. We give their derivation, including the inputs to the two
+short calculations \file{level.py} and \file{aextra.py} in
+\(R_5\)/\file{near/ends}. Both are included in job 7.
+
+\begin{lem}[First-level mass of a slice]\label{lem:slice}
+Let \(b\) be an indicator of mean \(d\) on a finite uniform sign cube.
+Put \(u=\sum_i(\E bX_i)^2\). Always \(u\le d/2\). On
+\([.15,.20]\) one has \(u<.4285d\). For \(0\le i\le8\), on
+\([.20+.005i,.205+.005i]\) one has \(u<A_i d\), where in order
+\[
+ (A_0,\ldots,A_8)=(.438,.441,.451,.458,.464,.470,.477,.485,.493).
+\]
+In particular \(u<.441d\) on the whole of \([.20,.21]\).
+\end{lem}
+
+\begin{proof}
+The odd part of \(b\) has squared norm
+\(\Pr\{b(X)\ne b(-X)\}/4\le d/2\) and contains the first projection.
+Complementation preserves \(u\). To prove the sharper statements, write
+\(p_1\ge p_2\ge\cdots\ge0\) for the singleton coefficients of \(b\)
+after signed permutation, padding by unused bits. These are coefficients
+of the indicator itself. Since \(p_i\le d\),
+\[
+ x=\frac{p_1+p_2}{2d}\in[0,1],\qquad
+ y=\frac{p_1-p_2}{2d}\in[0,\min(x,1-x)] .
+\]
+First establish auxiliary bounds \(u<Ad\) with \(A=.46\) on
+\([.20,.22]\) and \(A=.45\) on \([.20,.21]\). Then prove the
+\(.4285\) bound, followed by the nine additional bounds.
+
+\paragraph{Small sum of the first two coefficients.}
+On each density interval \([d_-,d_+]\) use the parameters below.
+The last nine rows are specified by the two lists following the table.
+\[
+\begin{array}{ccccc}
+ [d_-,d_+]& A&x_*&B&P\\\hline
+ {}[.20,.22]&.46&.90&2.241&.12\\
+ {}[.20,.21]&.45&.90&2.241&.12\\
+ {}[.15,.20]&.4285&.89&2.189&.0623\\
+ {}[.20+.005i,.205+.005i]&A_i&.92&B_i&P_i
+\end{array}
+\]
+\[
+\begin{aligned}
+ 1000(B_i)_{i=0}^8&=(2266,2286,2287,2296,2307,2317,2325,2330,2335),\\
+ 1000(P_i)_{i=0}^8&=(107,123,124,132,142,152,161,166,172).
+\end{aligned}
+\]
+Suppose \(x\le x_*\) and \(u\ge Ad\). Write \(J=b_1/\sqrt u\)
+for the normalized projection, \(s=3.6\), \(z_i=sp_i/\sqrt u\).
+The sum of the squared angles is \(s^2\), and
+\(z_i\le s\sqrt{d_+/A}<\pi\). We claim
+\(\E\cos(sJ)=\prod_i\cos z_i\le P\).
+Only positive products need attention. With no negative factors use
+\(\cos z\le e^{-z^2/2}\) for \(0\le z<\pi/2\), obtained by integrating
+\(-\tan z\le-z\). Six negative factors would exceed the sum of
+squares. With four, use \(-\cos z\le z-\pi/2\), the arithmetic mean
+bound for the product and the quadratic mean bound for the sum.
+The result is at most \(((s-\pi)/2)^4\).
+
+With two negative factors their mean angle \(\bar z\) is at most
+\(sx_*\sqrt{d_+/A}<B\). On \((\pi/2,\pi)\) the function
+\(\Phi(z)=\log(-\cos z)+z^2/2\) has positive derivative
+\(z-\tan z\) and second derivative \(-\tan^2z\).
+By concavity on the two angles and the previous exponential bound on
+the rest, the product is at most
+\[
+ e^{-s^2/2+2\Phi(\bar z)}\le \cos^2(B)e^{B^2-s^2/2}.
+\]
+The routine \file{small} checks that all three upper bounds are below
+\(P\). In the last test \(\pi/2<B<\pi\), so squaring the degree-26
+lower Taylor bound for the cosine gives an upper bound. The exponential
+in the denominator has positive argument and is bounded below by its
+degree-47 partial sum.
+
+The scalar inequality tested in \file{support} is, for \(e=0,1\)
+and \(t\ge0\),
+\[
+ et\le -.0544+.2865t^2+.0691\cos(3.6t)+.8727e .
+\]
+On \([0,5]\) substitute \(t=5v\) and replace the cosine by its
+degree-70 lower Taylor polynomial. For each of degrees \(26,34,70\)
+the cosine minus its Taylor polynomial has nonnegative derivative of that order
+and all lower derivatives vanish at zero. On each translated and
+rescaled interval \(0\le v'\le1\), bound the polynomial difference
+below by its constant coefficient plus all negative coefficients of
+positive degree. Bisection uses 15 and 27 pieces for the two labels.
+Beyond five use \(\cos\ge-1\) and the positive derivative of the
+remaining quadratic difference.
+With \(e=|b(X)-b(-X)|\) and \(t=|J|\), we get
+\[
+ 2\sqrt u=\E[(b(X)-b(-X))J]
+ \le .2321+.0691P+1.7454d<2\sqrt{Ad}.
+\]
+The square comparison at both density endpoints suffices by concavity
+of the square root. This contradiction handles \(x\le x_*\).
+
+\paragraph{Conditioning on the two largest coefficients.}
+For \(x\ge x_*\) fix the first two bits in the order
+\(++,+-,-+,--\). Denote the four conditional means by \(d_j\)
+and the norms of the first projections on the remaining bits by
+\(V_j\), \(0\le j\le3\). The two coefficient equations give
+\[
+ d_0-d_3=4dx,\qquad z:=d_1+d_2+2d_3=4d(1-x).
+\]
+The remaining coefficient vector is the average of the four conditional
+vectors. Thus the triangle inequality and \(y\le1-x\) give
+\begin{equation}\label{eq:slicetri}
+ u\le 2d^2\{x^2+(1-x)^2\}+\tfrac1{16}\Big(\sum_{j=0}^3 V_j\Big)^2 .
+\end{equation}
+On any rectangle with endpoints \(d_-,d_+\) and \(x_-,x_+\),
+the complement of the first slice has mean in
+\[
+ [\ell,h]=[1-4d_+,1-4d_-x_-]
+\]
+since \(4dx\le d_0\le4d\). If the known bound on that whole interval
+has coefficient \(C\), then for every \(b_0>0\),
+\[
+ V_0\le \sqrt{C(1-4dx)}
+ \le b_0/2+C(1-4dx)/(2b_0).
+\]
+The default \(C=1/2\) always works.
+
+\paragraph{Auxiliary bounds.}
+For \(j=1,2,3\) with \(V_j>0\), normalize the conditional first
+projection to a variance-one linear sum \(M_j\). Then
+\(V_j=\E[b^{(j)}M_j]\) for the corresponding slice \(b^{(j)}\).
+For any \(t>0\),
+\[
+ V_j\le td_j+\E(M_j-t)_+
+ \le td_j+e^{-1-t^2/2}/t.
+\]
+Indeed \((s-t)_+\le e^{t(s-t)-1}/t\) and
+\(\E e^{tM_j}\le e^{t^2/2}\) by the product of hyperbolic cosines.
+A zero projection satisfies the same bound. Take \(C=1/2\),
+\(b_0=.27\), \(t=2.55\). The sum of the four norms is bounded by
+\[
+ U=b_0/2+(1-4dx)/(4b_0)+tz+.017
+\]
+since \(3e^{-1-t^2/2}/t<.017\). In \eqref{eq:slicetri} replace the
+sum by \(U\). The resulting upper bound minus \(Ad\) is convex in
+each variable separately since \(U\) is affine in each separately.
+The four corner tests in \file{auxiliary} on each density range and
+\(x\in[.90,1]\) are strictly negative. This proves both auxiliary bounds.
+
+\paragraph{A sharper bound for the other three slices.}
+Let \(G_0\) be standard normal. A variance-one linear sign sum \(M\)
+satisfies
+\[
+ \E(M-t)_+^3\le J(t):=\E(G_0-t)_+^3.
+\]
+To see this, fix the other summands with sum \(c\), put \(F(s)=s_+^3\)
+and \(\psi(h)=(F(c+\sqrt h)+F(c-\sqrt h))/2\).
+For \(h>0\),
+\[
+ \psi'(h)=\tfrac14\int_{-1}^{1}F''(c+v\sqrt h)\,dv .
+\]
+The derivative extends from the right at zero. Since \(F''(s)=6s_+\)
+is convex, the contributions at \(v\) and \(-v\) have nondecreasing
+sum as \(h\) increases. Jensen's inequality for \(\psi\) applied to
+the square of a centered normal of the same variance replaces one
+sign summand by that normal. Absorb \(-t\) in \(c\) and iterate with
+independent replacements.
+
+By H\"older's inequality and the arithmetic--geometric mean inequality,
+\[
+ V_j\le td_j+J(t)^{1/3}d_j^{2/3}
+ \le td_j+\frac{J(t)}{3v_j^2}+\frac{2v_jd_j}{3}.
+\]
+Use \(v_1=v_2=v,\ v_3=2v\) with \(v>0\). This gives the bound
+\begin{equation}\label{eq:sliceU}
+ \sum_{j=0}^3 V_j\le U=
+ b_0/2+\frac{C(1-4dx)}{2b_0}+tz+\frac{3J(t)}{4v^2}+\frac{2vz}3 .
+\end{equation}
+Again four corners suffice on each rectangle with fixed parameters.
+For the normal density \(\phi\), integration by parts gives
+\[
+ J(t)=(t^2+2)\phi(t)-(t^3+3t)\Pr\{G_0\ge t\}.
+\]
+In \file{gaussian}, replace \(1/\sqrt{2\pi}\) by the upper bound
+\(.39894229\). Use the reciprocal of the degree-47 exponential sum
+at \(t^2/2\) in the density. For the tail subtract from \(1/2\) an
+upper estimate for the integral over \([0,t]\), using the degree-48
+Taylor polynomial for \(\exp(-s)\) at \(s=y^2/2\). Both replacements
+increase the resulting bound on \(J(t)\). The lower bound
+\(\pi>3.1415926\) follows from Machin's formula using eight terms for
+\(\arctan(1/5)\) and three for \(\arctan(1/239)\).
+
+\paragraph{The finite rectangles.}
+For \(A=.4285\) split the density at \(.197,.198,.199\), and use
+\[
+ x=.89,.90,.95,.97,.98,.985,.995,.999,1
+\]
+as successive endpoints. When \([\ell,h]\subset[.20,.22]\) use \(C=.46\),
+improved to \(.45\) if \([\ell,h]\subset[.20,.21]\). Otherwise use
+\(1/2\). In \file{level.py} the triples in \file{ranges()} mean
+\((1000b_0,100t,1000v)\). With the indicated upper bound on \(J(t)\),
+the 128 corners give
+\[
+ Ad-2d^2\{x^2+(1-x)^2\}-U^2/16>.000026 .
+\]
+For each of the nine additional density intervals use the endpoints
+\(.92,.95,.98,.995,.999,1\) in \(x\). In increasing order use
+\[
+ (t,v)=(1.45,1),(1.70,.94),(2.14,.90),(2.48,.77),(3.10,.70).
+\]
+In \file{aextra.py}, use \(C=.46,.4285,.412\) when \([\ell,h]\)
+lies wholly in \([.20,.22],[.15,.20],[0,.11]\), respectively,
+and \(1/2\) otherwise. Thus each improvement is already available.
+Take \(1000b_0=1+\lfloor1000\sqrt{C(\ell+h)/2}\rfloor\).
+The 180 corner differences are positive, with minimum at least
+\(12833\cdot10^{-9}\). Together with the small-sum tests this proves
+the lemma.
+\end{proof}
+
+
+\paragraph{Where the bounds enter.}
+Return to the two indicator slices \(k=f_-\), \(l=1-f_+\).
+They have the same mean \(d=(1-m)/2\). The two slices
+may depend on the same bits. At either endpoint of a row let \(z\) be the
+vector of multipliers after scaling by \(10^{-9}\), with indices
+starting at zero. In the two blocks of length 31, slots 11 and 42
+multiply the first-level masses. Indeed the diagonal formula at degree
+\(j\) includes
+\[
+ z_{i+10}+\1_{\{j=1\}}z_{i+11}+\1_{\{j\ {\rm odd}\}}z_{i+13},
+ \qquad i=0,31 ,
+\]
+as seen in \file{BaseG.py} and \file{block.py} of \file{mid/ProofMid}.
+Thus the charge for the middle term summed over both slices is at most
+\(Ad(z_{11}+z_{42})\). These two endpoint multipliers are nonnegative and
+interpolated affinely. The odd-level term uses \(d/2\) separately.
+The first two density labels of a row give the interval for the true
+\(d\). The expansion center in the fifth field does not select \(A\).
+
+\begin{center}\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Table in \(R_5\) & Routine & Density range & \(A\) & Active / all\\
+\midrule
+\file{near/bridge} & \file{bridge} & \([.08,.15]\)& .412 & 95 / 95\\
+\file{near/ends/ends} & \file{vends} & \([.15,.20]\)& .4285 & 18 / 18\\
+\file{mid/ProofMid/SimpleG} & \file{BaseG} & \([.15,.20]\)& .4285 & 16 / 16\\
+\file{mid/ProofMid/TightG} & \file{Tight} & \([.15,.20]\)& .4285 & 57 / 57\\
+\file{mid/ProofExt/Low} & \file{Extend} & \([.20,.21]\)& .441 & 15 / 37\\
+\file{near/ends/half} & \file{vhalf} & \([.15,.25]\)& .500 & 1 / 25\\
+\bottomrule
+\end{tabular}
+\end{center}
+A row is active here if one of the two entries at either endpoint
+is nonzero. This lists all active tables of this form in the
+\(R_5\) groups \file{near}, \file{mid} and \file{mid50}. In
+\file{ProofExt} the other table, \file{High}, uses \(1/2\).
+The routine \file{Extend} can use \(.441\) on the first additional
+band since \(.438<.441\). The same rule works across later bands
+because their constants increase. Thus a band ending above \(.245\)
+can always use \(1/2\). The supplement lists the exact density and
+correlation intervals and both vectors' entries for every row,
+including zero entries. The twelve-slot tenth-moment tables use
+\(A=.412\) in slots \(5,6,10,11\) of their own format, as follows
+from the three Parseval estimates above.
+
+There is also a use of \(A\) independent of these two multipliers.
+With \(d\in[d_-,d_+]\), the first-level mass \(V\) in the influence
+cut satisfies
+\[
+ V=\norm{k_1-l_1}_2^2\le
+ (\norm{k_1}_2+\norm{l_1}_2)^2\le4Ad\le4Ad_+ .
+\]
+For \file{Tight} in \file{ProofMid}, this explains both the affine
+endpoint \(4Ad=(857/500)d\) in the price test and the uniform cap
+\(4Ad_+\) in the spectral test. The coefficient \file{Cub} in the
+spatial subtraction is twice that cap. In \file{vga.py} the same
+formulas use \(A=1/2\). In \file{Extend.py} the cap instead comes from
+\(V=w-(1-2d)^2\le.6875-(1-2d_+)^2\).
+No entry with zero direct price removes a separate norm condition.
+
+
 
 \paragraph{The 51 earlier derivative intervals.}
 For the last table of Section~\ref{sec:reduction} use the same minimum and transport argument as in Sections~\ref{sec:one} and~\ref{sec:transport}, with lower limit \(.225\). Through \(.45\) use the low branch of \file{out/G}. For \file{Low57} continue to \(.55\) with \file{lead/further}. Its four anchors cover \([.55,.66]\). In increasing order the other five families have \(8,8,9,9,13\) anchors starting their coverage at \(.45\). In these six families both \(T\) and \(U\) are in thousandths. The first three points of \file{Low59} allow the larger mass band \([.58,.60]\). For \(w\ge.52\) the five source bounds in order of increasing correlation are
@@ -975,7 +1258,9 @@ The companion archive contains the central kernels and tables, the source calcul
 In a clean extraction, use \file{python -B replay.py joins} for Table~\ref{tab:anchors} and the ordinary joins, \file{python -B replay.py curves} for the source bounds, and \file{python -B replay.py pilot} for the example. The script lists individual point families. Use \file{python -B outer.py list} for all 104 indexed checks, and replace \file{list} by an index to run that job. Jobs 1--87 are the earlier and outer tests, jobs 88--94 supply the extra local and scalar inputs to Section~\ref{sec:extra}, and jobs 95--104 execute the ten central families. The archive includes \file{Guide.md} for the section and parameter map and \file{Derivations.md} for the endpoint and derivative algebra. Use \file{validate.py} for the additional 51 joins and \file{extensions.py} for the quantitative polynomials. The proof uses exact arithmetic or outward enclosures at acceptance. Floating-point choices of trial supports or subdivisions are permitted only with subsequent verification. Fixed-width integer ranges, polynomial transformations, the encoding of each inequality, the interpreter, numerical library and compiler when used are part of the computational trust boundary.
 
 \paragraph{Status.}
-This preprint presents a computer-assisted proof for review. The transfer calculation has been independently reconstructed for all 183 derivative intervals and the eight ordinary spans. The 51 earlier derivative joins were also reconstructed. The worked point, third-order source bounds for the central domain, conditional cap tests, low and high endpoint tests, the inner three-bit calculation, the 119 support boxes of job 52, five head calculations and all nine left-edge boxes were replayed. The left-edge calculation checks 9477 spatial leaves after the scalar price adjustment. These checks do not amount to a fresh execution of every finite inequality in this proof. An end-to-end proof assistant theorem remains open.
+For the slice lemma and the parameter audit, run \file{python -B slice\_check.py}. The resulting checks of support inequalities, rectangle corners and multiplier domains are separate from the full jobs. This revision keeps all earlier numerical inputs and calculation programs unchanged.
+
+This preprint presents a computer-assisted proof for review. In the preceding version the transfer calculation has been independently reconstructed for all 183 derivative intervals and the eight ordinary spans. The 51 earlier derivative joins were also reconstructed. The worked point, third-order source bounds for the central domain, conditional cap tests, low and high endpoint tests, the inner three-bit calculation, the 119 support boxes of job 52, five head calculations and all nine left-edge boxes were replayed. The left-edge calculation checks 9477 spatial leaves after the scalar price adjustment. These checks do not amount to a fresh execution of every finite inequality in this proof. An end-to-end proof assistant theorem remains open.
 
 \begin{thebibliography}{9}
 \bibitem{CWY} J. Chen, S. Watanabe and L. Yu.
@@ -992,8 +1277,3 @@ Cambridge University Press, 2014. \href{https://arxiv.org/abs/2105.10386}{Revise
 \href{https://arxiv.org/abs/2410.10147}{arXiv:2410.10147}.
 \end{thebibliography}
 \end{document}
-
-
-
-
-
