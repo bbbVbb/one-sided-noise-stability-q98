@@ -1,0 +1,6 @@
+>>> python -B Order98Round7/Round6/Round5/critical/up/freeze/check330.py
+boxes 119 cosine supports 108 min gap x1e12 floored 4493381 min scalar x1e12 floored 2620814
+closed cells checked 1110
+Anchor.json spectral upper -999876341/1000000000000 spatial lower -1055999876341/1000000000000 (2226, 16, 1)
+scalar coefficients x1e14 -19979916645509 608158731356797 95103499971330 17889233666905
+PASS through .3300

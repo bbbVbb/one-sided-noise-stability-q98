@@ -1,0 +1,434 @@
+Clean certificate extraction. CPU commands run serially.
+>>> -B replay.py hash
+Verified 1405 file hashes
+>>> -B extra/inventory.py
+PASS 104 jobs and arguments, unchanged upstream hashes, restored proof references
+>>> -B outer.py list
+1 caps Order98Round7/Round6/Round5/auditband/lemma.py
+2 caps Order98Round7/Round6/Round5/auditWinSpec/caps.py
+3 endpoints Order98Round7/Round6/Round5/auditlow/LowCold.py
+4 endpoints Order98Round7/Round6/Round5/auditlow/NearCold.py
+5 endpoints Order98Round7/Round6/Round5/high/HighTen.py
+6 endpoints Order98Round7/Round6/Round5/upper/Upper/wide.py
+7 endpoints Order98Round7/Round6/Round5/near/verifyNear.py
+8 local5 Order98Round7/Round6/Round5/majorred/inner.py
+9 local5 Order98Round7/Round6/Round5/major/freeze/verify.py
+10 local5 Order98Round7/Round6/Round5/major/ext/verify.py
+11 local5 Order98Round7/Round6/Round5/major/five/verify.py
+12 local5 Order98Round7/Round6/Round5/major/five10/verify.py
+13 local5 Order98Round7/Round6/Round5/hunt/freeze/Weighted.py
+14 local5 Order98Round7/Round6/Round5/hunt/extensions/freeze/BoundFinal.py
+15 left Order98Round7/Round6/Round5/out/Low/verify.py
+16 left Order98Round7/Round6/Round5/out/G/verify.py
+17 left Order98Round7/Round6/Round5/out/GSharp/verify.py
+18 left Order98Round7/Round6/Round5/out/GEdge/verify.py
+19 influence5 Order98Round7/Round6/Round5/cap/Middle/first.py
+20 influence5 Order98Round7/Round6/Round5/out/TiltCap.py
+21 influence5 Order98Round7/Round6/Round5/mid/ProofMid/check.py
+22 influence5 Order98Round7/Round6/Round5/near/ends/exlow.py
+23 influence5 Order98Round7/Round6/Round5/near/ends/ex51.py
+24 influence5 Order98Round7/Round6/Round5/near/ends/ex54.py
+25 influence5 Order98Round7/Round6/Round5/near/ends/ex55.py
+26 influence5 Order98Round7/Round6/Round5/mid/Proof51/check.py
+27 influence5 Order98Round7/Round6/Round5/mid/Proof52/check.py
+28 influence5 Order98Round7/Round6/Round5/mid/ProofPsi/check.py
+29 influence5 Order98Round7/Round6/Round5/mid/ProofHarm/check.py
+30 influence5 Order98Round7/Round6/Round5/mid/ProofTilt/check.py
+31 influence5 Order98Round7/Round6/Round5/mid/ProofExt/check.py
+32 influence5 Order98Round7/Round6/Round5/near/Joint/check.py
+33 influence5 Order98Round7/Round6/Round5/mid50/Verified630/verify.py
+34 influence5 Order98Round7/Round6/Round5/mid50/Verified640/verify.py
+35 influence5 Order98Round7/Round6/Round5/mid50/Verified660/verify.py
+36 influence5 Order98Round7/Round6/Round5/mid50/Verified64X/verify.py
+37 influence5 Order98Round7/Round6/Round5/mid50/Verified64Y/verify.py
+38 low5 Order98Round7/Round6/Round5/lead/band/checkband.py
+39 low5 Order98Round7/Round6/Round5/lead/mix/checkband.py
+40 low5 Order98Round7/Round6/Round5/lead/sharp/checkband.py
+41 low5 Order98Round7/Round6/Round5/lead/further/checkband.py
+42 low5 Order98Round7/Round6/Round5/lead/link/checkband.py
+43 low5 Order98Round7/Round6/Round5/upper/Upper/check.py
+44 low5 Order98Round7/Round6/Round5/upper/G/check.py
+45 low5 Order98Round7/Round6/Round5/bridge60/Verified/check.py
+46 low5 Order98Round7/Round6/Round5/upper/P55/check.py
+47 low5 Order98Round7/Round6/Round5/upper/High57/check.py
+48 ends5 Order98Round7/Round6/Round5/cap/Verified/first.py
+49 ends5 Order98Round7/Round6/Round5/cap/Peaks/first.py
+50 ends5 Order98Round7/Round6/Round5/cap/Spread/check.py
+51 ends5 Order98Round7/Round6/Round5/critical/stronger/freeze/verify.py
+52 ends5 Order98Round7/Round6/Round5/critical/up/freeze/check330.py
+53 ends5 Order98Round7/Round6/Round5/upper/MiddleHigh/check.py
+54 ends5 Order98Round7/Round6/Round5/upper/Wider/wide55.py
+55 curves6 Order98Round7/Round6/Round5/Wide98/Left/cert.py
+56 curves6 Order98Round7/Round6/Round5/Wide98/Left/extra.py
+57 heads Order98Round7/Round6/Heads/heads/Triple/test.py
+58 heads Order98Round7/Round6/Heads/heads/Tight/test.py
+59 heads Order98Round7/Round6/Heads/heads/Four/test.py
+60 heads Order98Round7/Round6/Heads/heads/Further/check.py
+61 heads Order98Round7/Round6/Heads/heads/Spread/check.py
+62 local6 Order98Round7/Round6/Local/local/Frozen/verify.py
+63 local6 Order98Round7/Round6/Local/local/Frozen/wide.py
+64 local6 Order98Round7/Round6/Local/local/Frozen/gates.py
+65 local6 Order98Round7/Round6/Local/local/Frozen/group.py
+66 local6 Order98Round7/Round6/Local/local/Frozen/extra.py
+67 local6 Order98Round7/Round6/Local/local/Frozen/close.py
+68 local6 Order98Round7/Round6/Local/local/Frozen/cap7.py
+69 influence6 Order98Round7/Round6/Mid/mid/Proof49/check.py
+70 influence6 Order98Round7/Round6/Mid/mid/Proof49Low/check.py
+71 influence6 Order98Round7/Round6/Mid/mid/Proof50/check.py
+72 low6 Order98Round7/Round6/Small/small/Low57/check.py
+73 low6 Order98Round7/Round6/Small/small/Low58/check.py
+74 low6 Order98Round7/Round6/Small/small/Low59/check.py
+75 low6 Order98Round7/Round6/Small/small/Low61/check.py
+76 low6 Order98Round7/Round6/Low62/mid/Low62/check.py
+77 curves6 Order98Round7/Round6/Low62/mid/Low62/Audit/Curves62.py
+78 low6 Order98Round7/Round6/Low63/mid/Low63/check.py
+79 curves6 Order98Round7/Round6/Low63/mid/Low63/Audit/Curves63.py
+80 right6 Order98Round7/Round6/High/upper/Block/verify.py
+81 right6 Order98Round7/Round6/High/upper/Caps/verify.py
+82 right6 Order98Round7/Round6/High/upper/Max/verify.py
+83 right6 Order98Round7/Round6/High/upper/LowBand/verify.py
+84 right6 Order98Round7/Round6/High/upper/LowPlus/verify.py
+85 right6 Order98Round7/Round6/Plus/upper/LowCaps/verify.py
+86 right6 Order98Round7/Round6/End63/upper/BandEnd/verify.py
+87 edge Order98Round7/Edge/check.py Order98Round7/Round6/Round5 Order98Round7/Round6
+88 mixture Order98Round7/Mixed/gthree7/bern.py
+89 mixture Order98Round7/Mixed/gthree7/direct.py
+90 mixture Order98Round7/Mixed/gthreeext7/verify.py
+91 mixture Order98Round7/Mixed/gfive7/verify.py
+92 mixture Order98Round7/Mixed/gfiveext7/Qcheck.py
+93 mixture Order98Round7/Round6/Round5/major/ten/verify.py
+94 mixture threshold.py
+95 central Order98Round7/Lower64/mid/Lower64/check.py
+96 central Order98Round7/Round6/Phase64/mid/Phase64/check.py
+97 central Order98Round7/Mid65B/lead/Mid65B/check.py
+98 central Order98Round7/Mid65/mid/Mid65/check.py
+99 central Order98Round7/Mid66B/lead/Mid66B/check.py
+100 central Order98Round7/Mid66/mid/Mid66/check.py
+101 central Order98Round7/Mid67B/lead/Mid67B/check.py
+102 central Order98Round7/Mid67/mid/Mid67/check.py
+103 central Order98Round7/Round6/End64/upper/BandTop/verify.py
+104 central Order98Round7/PhaseEnd/upper/PhaseEnd/verify.py
+Indexed 104 executed 0
+>>> -B slice_check.py
+Level one verified, cosine pieces 10
+Support label 0 translated intervals 15
+Support label 1 translated intervals 27
+Small x, A 857/2000 minimum slack after squaring 73967428951/10000000000000000
+Small x, A 23/50 minimum slack after squaring 37374039/2500000000
+Auxiliary 4 corners minimum slack 371/5062500
+Small x, A 9/20 minimum slack after squaring 2410207631/250000000000
+Auxiliary 4 corners minimum slack 76597631/291600000000
+Gaussian corners 128 slack x 10^9 rounded down 26665 at [Fraction(99, 500), Fraction(199, 200), 1, 5]
+PASS .4285
+Small x, A 219/500 minimum slack after squaring 239187377951/100000000000000
+Band 200 205 219/500 min slack 104129 (Fraction(1, 1), Fraction(41, 200))
+Small x, A 441/1000 minimum slack after squaring 182915603111/100000000000000
+Band 205 210 441/1000 min slack 114733 (Fraction(1, 1), Fraction(21, 100))
+Small x, A 451/1000 minimum slack after squaring 212274355391/25000000000000
+Band 210 215 451/1000 min slack 128209 (Fraction(1, 1), Fraction(43, 200))
+Small x, A 229/500 minimum slack after squaring 75959101471/6250000000000
+Band 215 220 229/500 min slack 197828 (Fraction(1, 1), Fraction(11, 50))
+Small x, A 58/125 minimum slack after squaring 1450030959/97656250000
+Band 220 225 58/125 min slack 12833 (Fraction(1, 1), Fraction(9, 40))
+Small x, A 47/100 minimum slack after squaring 110036127231/6250000000000
+Band 225 230 47/100 min slack 227312 (Fraction(1, 1), Fraction(23, 100))
+Small x, A 477/1000 minimum slack after squaring 2145615008519/100000000000000
+Band 230 235 477/1000 min slack 85947 (Fraction(1, 1), Fraction(47, 200))
+Small x, A 97/200 minimum slack after squaring 668450097111/25000000000000
+Band 235 240 97/200 min slack 152081 (Fraction(1, 1), Fraction(6, 25))
+Small x, A 493/1000 minimum slack after squaring 802060642319/25000000000000
+Band 240 245 493/1000 min slack 193055 (Fraction(1, 1), Fraction(49, 200))
+PASS 9 bands
+('BaseG', 4285) 16 active of 16
+('Cert3', 5000) 0 active of 10
+('CheckFast', 4930) 0 active of 8
+('CheckFast', 5000) 0 active of 21
+('E11', 4510) 0 active of 25
+('E9', 5000) 0 active of 3
+('Extend', 4410) 15 active of 37
+('H5Verify', 4700) 0 active of 17
+('H5Verify', 4770) 0 active of 23
+('H5Verify', 4850) 0 active of 31
+('H5Verify', 4930) 0 active of 1
+('H5Verify', 5000) 0 active of 18
+('H5Verify+Reprice', 4930) 0 active of 34
+('HVerifyB', 4580) 0 active of 15
+('HVerifyB', 4640) 0 active of 15
+('Tight', 4285) 57 active of 57
+('Tight', 5000) 0 active of 52
+('bridge', 4120) 95 active of 95
+('near10', 4120) 110 active of 110
+('vends', 4285) 18 active of 18
+('verify', 5000) 0 active of 135
+('vga', 5000) 0 active of 41
+('vhalf', 5000) 1 active of 25
+('vre', 5000) 0 active of 35
+('waxt', 4640) 0 active of 14
+('waxt', 4700) 0 active of 20
+('waxt', 4770) 0 active of 7
+('waxt', 4850) 0 active of 13
+('waxt', 4930) 0 active of 4
+('waxt', 5000) 0 active of 9
+PASS support calculations and multiplier domains: 909 entries
+The spatial and spectral proofs of the other rows still require their own jobs.
+>>> -B extra/left.py
+anchor saving 1214674489062339/2500000000000000
+PASS 6 left rows, min source 1100411423246629/2500000000000000 max rate upper 5639835033/78125000000 H(.33) lower 35913863/598838200
+>>> -B extra/lattice.py
+joint 31/50 low7 82 retained leaves, ceiling x1e9 619958493
+joint 31/50 nine 4 retained leaves, ceiling x1e9 613356375
+joint 563/1000 high7 6 retained leaves, ceiling x1e9 562810779
+joint 563/1000 nine 171 retained leaves, ceiling x1e9 562909828
+26 34 rows, nonzero 128 endpoints 0 eligible joint endpoints by cut {}
+69 58 rows, nonzero 128 endpoints 48 eligible joint endpoints by cut {6500: 24, 6600: 24}
+70 34 rows, nonzero 128 endpoints 0 eligible joint endpoints by cut {}
+71 43 rows, nonzero 128 endpoints 22 eligible joint endpoints by cut {6600: 22}
+PASS heads, grid cases, joint bounds and sign checks
+>>> -B replay.py curves
+Verified 1405 file hashes
+Running third_curves.py <root>\Order98Round7\Lower64\mid\Lower64\Audit\Curves64.py
+SPACE 425 500 2500 [6, 4, 6, 4]
+SPECTRUM 425 500 14114 14064 873
+SPACE 500 560 3000 [6, 4, 6, 4]
+SPECTRUM 500 560 20034 19960 865
+SPACE 560 610 4500 [6, 5, 6, 5]
+SPECTRUM 560 610 27254 27114 567
+SPACE 610 650 4900 [8, 6, 8, 6]
+SPECTRUM 610 650 37108 36809 527
+SPACE 650 700 6500 [8, 3, 8, 3]
+SPECTRUM 650 700 70813 70299 461
+PASS w=.63..64, .64..671, all five curvature rows
+Running Order98Round7\Lower64\mid\Lower64\Audit\AmplitudeWide.py
+s interval [0,4/5], u real, quartic coefficient 69/500
+P lower bound x1e12 (floor) 31126936385 leaves 2 depth 1
+PASS amplitude
+Running Order98Round7\Round6\Phase64\mid\Phase64\Audit\Amplitude.py
+s interval [0,2/3], u real, quartic coefficient 11663/100000
+P lower bound x1e12 (floor) 36446099 leaves 8 depth 7
+PASS amplitude
+Running Order98Round7\PhaseEnd\upper\PhaseEnd\Amplitude.py
+s interval [0,2/3], u real, quartic coefficient 11663/100000
+P lower bound x1e12 (floor) 36446099 leaves 8 depth 7
+PASS amplitude
+row 660 680 spatial 12 m 64 upper 1228
+row 680 700 spatial 12 m 72 upper 1409
+row 700 725 spatial 13 m 72 upper 1698
+row 725 750 spatial 14 m 88 upper 2081
+row 750 775 spatial 14 m 96 upper 2598
+row 775 800 spatial 14 m 112 upper 3334
+row 800 825 spatial 14 m 128 upper 4407
+row 825 850 spatial 14 m 152 upper 6033
+row 850 875 spatial 14 m 184 upper 8679
+row 875 900 spatial 14 m 240 upper 13594
+>>> -B replay.py joins
+Verified 1405 file hashes
+Running recheck.py
+Lower64 16 394643
+Phase64 14 438306
+Mid65B 17 411152
+Mid65 34 375631
+Mid66B 17 370718
+Pilot lambda 30722967552123/1000000000000000 loss upper x1e12 19557215863 lower x1e12 342784137
+Mid66 34 342784
+Mid67B 17 385987
+Mid67 34 411152
+183 derivative intervals and hashes agree. Units above: 1e-9.
+BandTop 660 670 V lower x1e9 15100444
+BandTop 670 680 V lower x1e9 39984334
+BandTop 680 700 V lower x1e9 31900835
+BandTop 700 715 V lower x1e9 107173139
+PhaseEnd 660 670 V lower x1e9 1633748
+PhaseEnd 670 680 V lower x1e9 37081042
+PhaseEnd 680 700 V lower x1e9 39112603
+PhaseEnd 700 715 V lower x1e9 120550402
+PASS joins only. Point inequalities and source bounds are inputs.
+>>> -B validate.py
+Low57 4 15895479 in units of 1e-9
+Low58 8 7895479 in units of 1e-9
+Low59 8 10904981 in units of 1e-9
+Low61 9 5221830 in units of 1e-9
+Low62 9 4148567 in units of 1e-9
+Low63 13 662951 in units of 1e-9
+PASS 51 lower-mass transfers conditional on point and source bounds
+S4 6600 6650 >= 230 x1e-4
+S4 6650 6700 >= 310 x1e-4
+S4 6700 6710 >= 385 x1e-4
+4250_4375_0_5000_6400_6600.json 6600 6650 spectrum 6817346207/100000000000 credit 1240829599/25000000000 target 1864027811/100000000000
+4250_4375_0_5000_6400_6600.json 6650 6700 spectrum 105376020257/1000000000000 credit 1672422503/25000000000 target 38579120137/1000000000000
+4250_4375_0_5000_6400_6600.json 6700 6710 spectrum 14103444939/125000000000 credit 4154081701/50000000000 target 7461481373/250000000000
+4375_4437_0_5000_6400_6600.json 6600 6650 spectrum 4071282389/100000000000 credit 6107178431/100000000000 target -1012948021/50000000000
+4375_4437_0_5000_6400_6600.json 6650 6700 spectrum 16474494499/200000000000 credit 8231414407/100000000000 target 6333137/40000000000
+4375_4437_0_5000_6400_6600.json 6700 6710 spectrum 1133904173/12500000000 credit 20445771269/200000000000 target -2283304501/200000000000
+4437_4500_0_5000_6400_6600.json 6600 6650 spectrum 4317644483/100000000000 credit 407327723/6250000000 target -437919817/20000000000
+4437_4500_0_5000_6400_6600.json 6650 6700 spectrum 21586831427/250000000000 credit 549006931/6250000000 target -348445813/250000000000
+4437_4500_0_5000_6400_6600.json 6700 6710 spectrum 47514030863/500000000000 credit 1363662377/12500000000 target -6982464217/500000000000
+Scalar check only. Space not verified.
+>>> -B extensions.py
+Ninth moment coefficient list verified
+Kernel row 1 minimum Bernstein control times 1e9 floored 2481504697
+Kernel row 2 minimum Bernstein control times 1e9 floored 2488888888
+Kernel row 3 minimum Bernstein control times 1e9 floored 1039540495
+Kernel row 4 minimum Bernstein control times 1e9 floored 319620014
+Kernel row 5 minimum Bernstein control times 1e9 floored 23315480
+PASS quantitative constants, given the stated local and global inputs
+>>> -B replay.py pilot
+Verified 1405 file hashes
+Running Order98Round7\Mid66\mid\Mid66\point.py 752-6150 20 1/10
+6150 69aaaa2a0ff1c94ead4bd56da63851b6038453ce296d9d2f4f072d6f06349967
+Gaussian 34111463/100000000000
+collapsed 0,15,32 -6845836135 366558709728 321376992
+total 2113/200000000000
+finite 2679/256000000000
+tangent 0
+tail 1/10000000000
+K 97
+eta 0
+rho 0
+price 1.0565e-08
+point SHA256 69aaaa2a0ff1c94ead4bd56da63851b6038453ce296d9d2f4f072d6f06349967
+PASS tail 6150 21/4
+cut 0 0 -21/4 -5 961 961 0 0.1
+cut 0 1 -5 -19/4 1922 1922 0 0.1
+cut 0 2 -19/4 -9/2 2883 2883 0 0.2
+cut 0 3 -9/2 -17/4 3844 3844 0 0.2
+cut 0 4 -17/4 -4 4805 4805 0 0.3
+cut 0 5 -4 -15/4 5766 5766 0 0.3
+cut 0 6 -15/4 -7/2 6727 6727 0 0.3
+cut 0 7 -7/2 -13/4 7688 7688 0 0.4
+cut 0 8 -13/4 -3 8649 8649 0 0.4
+cut 0 9 -3 -29/10 9610 9610 0 0.5
+cut 0 10 -29/10 -11/4 10571 10571 0 0.5
+cut 0 11 -11/4 -27/10 11532 11532 0 0.5
+cut 0 12 -27/10 -13/5 12493 12493 0 0.6
+cut 0 13 -13/5 -5/2 13454 13454 0 0.6
+cut 0 14 -5/2 -12/5 14415 14415 0 0.7
+cut 0 15 -12/5 -23/10 15376 15376 0 0.7
+cut 0 16 -23/10 -9/4 16337 16337 0 0.8
+cut 0 17 -9/4 -21/10 17298 17298 0 0.8
+cut 0 18 -21/10 -2 18259 18259 0 0.8
+cut 0 19 -2 -9/5 19220 19220 0 0.9
+cut 0 20 -9/5 -7/4 20181 20181 0 0.9
+cut 0 21 -7/4 -3/2 21142 21142 0 1.0
+cut 0 22 -3/2 -5/4 22103 22103 0 1.0
+cut 0 23 -5/4 -1 23064 23064 0 1.0
+cut 0 24 -1 -3/4 24025 24025 0 1.1
+cut 0 25 -3/4 -1/2 24986 24986 0 1.1
+cut 0 26 -1/2 -1/4 25947 25947 0 1.2
+cut 0 27 -1/4 0 26908 26908 0 1.2
+cut 0 28 0 1/4 27925 27897 8 1.3
+cut 0 29 1/4 1/2 28934 28882 8 1.4
+cut 0 30 1/2 3/4 30011 29901 8 1.5
+cut 0 31 3/4 1 31152 30952 8 1.6
+cut 0 32 1 5/4 32665 32189 8 1.8
+cut 0 33 5/4 3/2 33990 33332 8 1.9
+cut 0 34 3/2 7/4 35327 34481 8 2.1
+cut 0 35 7/4 9/5 36320 35458 8 2.1
+cut 0 36 9/5 2 37395 36476 8 2.2
+cut 0 37 2 21/10 38402 37460 8 2.3
+cut 0 38 21/10 9/4 39381 38430 8 2.3
+cut 0 39 9/4 23/10 40348 39394 8 2.4
+cut 0 40 23/10 12/5 41329 40365 8 2.4
+cut 0 41 12/5 5/2 42326 41344 8 2.5
+cut 0 42 5/2 13/5 43307 42315 8 2.5
+cut 0 43 13/5 27/10 44268 43276 8 2.5
+cut 0 44 27/10 11/4 45229 44237 8 2.6
+cut 0 45 11/4 29/10 46190 45198 8 2.6
+cut 0 46 29/10 3 47151 46159 8 2.7
+cut 0 47 3 13/4 48112 47120 8 2.7
+cut 0 48 13/4 7/2 49073 48081 8 2.7
+cut 0 49 7/2 15/4 50062 49056 8 2.9
+cut 0 50 15/4 4 51023 50017 8 2.9
+cut 0 51 4 17/4 51984 50978 8 2.9
+cut 0 52 17/4 9/2 52945 51939 8 3.0
+cut 0 53 9/2 19/4 53906 52900 8 3.0
+cut 0 54 19/4 5 54867 53861 8 3.1
+cut 0 55 5 21/4 55828 54822 8 3.1
+PASS 0 -21/4 21/4 54822 8
+cut 1 0 0 1/4 1085 1023 8 0.1
+cut 1 1 1/4 1/2 2046 1984 8 0.1
+cut 1 2 1/2 3/4 3007 2945 8 0.2
+cut 1 3 3/4 1 3968 3906 8 0.2
+cut 1 4 1 5/4 4929 4867 8 0.3
+cut 1 5 5/4 3/2 5890 5828 8 0.3
+cut 1 6 3/2 7/4 6851 6789 8 0.4
+cut 1 7 7/4 9/5 7812 7750 8 0.4
+cut 1 8 9/5 2 8773 8711 8 0.4
+cut 1 9 2 21/10 9734 9672 8 0.5
+cut 1 10 21/10 9/4 10695 10633 8 0.5
+cut 1 11 9/4 23/10 11656 11594 8 0.6
+cut 1 12 23/10 12/5 12617 12555 8 0.6
+cut 1 13 12/5 5/2 13578 13516 8 0.7
+cut 1 14 5/2 13/5 14543 14479 8 0.7
+cut 1 15 13/5 27/10 15514 15445 8 0.7
+cut 1 16 27/10 11/4 16481 16409 8 0.8
+cut 1 17 11/4 29/10 17444 17371 8 0.8
+cut 1 18 29/10 3 18405 18332 8 0.9
+cut 1 19 3 13/4 19366 19293 8 0.9
+cut 1 20 13/4 7/2 20327 20254 8 1.0
+cut 1 21 7/2 15/4 21288 21215 8 1.0
+cut 1 22 15/4 4 22249 22176 8 1.0
+cut 1 23 4 17/4 23210 23137 8 1.1
+cut 1 24 17/4 9/2 24171 24098 8 1.1
+cut 1 25 9/2 19/4 25132 25059 8 1.2
+cut 1 26 19/4 5 26093 26020 8 1.2
+cut 1 27 5 21/4 27054 26981 8 1.3
+PASS 1 0 21/4 26981 8
+cut -1 0 0 1/4 1005 983 10 0.1
+cut -1 1 1/4 1/2 1966 1944 10 0.1
+cut -1 2 1/2 3/4 2927 2905 10 0.2
+cut -1 3 3/4 1 3888 3866 10 0.2
+cut -1 4 1 5/4 4849 4827 10 0.2
+cut -1 5 5/4 3/2 5810 5788 10 0.3
+cut -1 6 3/2 7/4 6771 6749 10 0.3
+cut -1 7 7/4 9/5 7732 7710 10 0.4
+cut -1 8 9/5 2 8693 8671 10 0.4
+cut -1 9 2 21/10 9654 9632 10 0.4
+cut -1 10 21/10 9/4 10615 10593 10 0.5
+cut -1 11 9/4 23/10 11576 11554 10 0.5
+cut -1 12 23/10 12/5 12537 12515 10 0.6
+cut -1 13 12/5 5/2 13498 13476 10 0.6
+cut -1 14 5/2 13/5 14459 14437 10 0.6
+cut -1 15 13/5 27/10 15420 15398 10 0.7
+cut -1 16 27/10 11/4 16381 16359 10 0.7
+cut -1 17 11/4 29/10 17342 17320 10 0.8
+cut -1 18 29/10 3 18303 18281 10 0.8
+cut -1 19 3 13/4 19264 19242 10 0.9
+cut -1 20 13/4 7/2 20225 20203 10 0.9
+cut -1 21 7/2 15/4 21186 21164 10 0.9
+cut -1 22 15/4 4 22147 22125 10 1.0
+cut -1 23 4 17/4 23108 23086 10 1.0
+cut -1 24 17/4 9/2 24069 24047 10 1.1
+cut -1 25 9/2 19/4 25030 25008 10 1.1
+cut -1 26 19/4 5 25991 25969 10 1.1
+cut -1 27 5 21/4 26952 26930 10 1.2
+PASS -1 0 21/4 26930 10
+ANCHOR PASS 6150 1/50 1/10000 D-lambda*Dprime >= 199/10000
+>>> node joins
+72 Low57 4 [ 15895479, '603-5800', 88104520033 ]
+73 Low58 8 [ 7895479, '604-5800', 88104520033 ]
+74 Low59 8 [ 10904981, '606-5800', 80095018212 ]
+75 Low61 9 [ 5221830, '613-5500', 100778169185 ]
+76 Low62 9 [ 4148567, '618-6400', 162851432231 ]
+78 Low63 13 [ 662951, '639-5500', 14337048410 ]
+95 Lower64 16 [ 394643, '704-5000', 54505356760 ]
+96 Phase64 14 [ 438306, '660-6100', 13461693872 ]
+97 Mid65B 17 [ 411152, '725-5200', 55488847294 ]
+98 Mid65 34 [ 375631, '717-6250', 17524368843 ]
+99 Mid66B 17 [ 370718, '751-5650', 21529281222 ]
+100 Mid66 34 [ 342784, '752-6150', 19557215863 ]
+101 Mid67B 17 [ 385987, '771-6050', 15514012119 ]
+102 Mid67 34 [ 411152, '763-5200', 55488847294 ]
+103 BandTop 5 [ 15100444466, 39984334377, 31900835278, 107173139013 ]
+104 PhaseEnd 14 [ 1633748398, 37081042911, 39112603554, 120550402581 ]
+>>> node atlas
+R5 tables 188 cells 226
+job52 cell cover 119 226 11 min x10^12 2620814n
+right 64
+R6 influence joins
+>>> node corners
+bern 46 0 5
+bern 46 1 5
+bern 66 0 5
+bern 66 1 5
+corner lower 1e9 [ [ 8, 73283 ], [ 128, 26665 ], [ 180, 12833 ] ]
+w<=.60 scalar join closes

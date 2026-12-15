@@ -1,0 +1,105 @@
+index	group	role	scope_this_revision	v1.0.2_individual	replay_command	entrypoint_sha256	input_table_sha256_if_selected
+1	caps	main group	not replayed in full	reported	python -B outer.py 1	9cafc7a6f06444aa203c2d5f68d24333e7eab4934132c26211385c1ebe4f355f	
+2	caps	main group	not replayed in full	reported	python -B outer.py 2	16102e0692190b09a0838443fe940c14bd24916646e017e5934acc808e0f6ce8	
+3	endpoints	main group	not replayed in full	reported	python -B outer.py 3	f049056f350d3f73fa8376e794d6e346a6a3a6739d9ebcc987c8caddc25e3889	
+4	endpoints	main group	not replayed in full	reported	python -B outer.py 4	d7fe8724d36c245540aa3bca5a2a34f6c10a5cae5b82ba23a9d37faf169143fb	
+5	endpoints	main group	not replayed in full	reported	python -B outer.py 5	897485a9d1cab3672933c78faadca6baf96a48bb196318eed61a033ca6528caf	
+6	endpoints	main group	not replayed in full	unlisted	python -B outer.py 6	06a32567ecf10a8c70d841082cc5d8c7fd60ab6a5c1a453ca3d6e4d54179b367	
+7	endpoints	main group	not replayed in full	unlisted	python -B outer.py 7	817f7130c171b9aa5469f3b00054027b45f5ccbcbbf361ef850824501b56458b	
+8	local5	main group	full script	reported	python -B outer.py 8	58a50b18b38e448571c7e2c8604d18108b8451f2e2765a2980e0dc000808af68	
+9	local5	main group	full script	unlisted	python -B outer.py 9	ba32a4b7f60c22694f87ae0019a5966ac3cbc1aa602e34bcbfba28c215f13a47	2ca94f94921f57fc4921e131a7ff1edd4c878e0567d440262047e1639df99209
+10	local5	main group	full script	unlisted	python -B outer.py 10	95e251ad45537cc422be15f6ed449b2965b7994705c28d5fb785fc337952f0aa	c295158979a6dce71d586a91b3fe64eec00f75facfc9f6221bfa212bec002106
+11	local5	main group	full script	unlisted	python -B outer.py 11	82f59d683f95812b892dd192b4b74c829e628526256fc99b3189946e72f72a22	
+12	local5	main group	full script	unlisted	python -B outer.py 12	b5986f2518f586d29ef849a4eaed8d58dcaa221b18f6d82f69fda8d74717576c	cd747c574e96281ef9cc6a8b2269078ffbeeda1b99162dce8ab796bcca2e2c16
+13	local5	main group	not replayed in full	unlisted	python -B outer.py 13	75a51ae1fd7a59a28c314a915e0919706d87ee9e7c29ab732efb72afa6ec46f9	
+14	local5	main group	not replayed in full	unlisted	python -B outer.py 14	e3cd0251f307009bea53871a1e55c261d2e9907f1a7684f61a676cf7e46f465a	
+15	left	main group	not replayed in full	unlisted	python -B outer.py 15	b4a042ac27e11c29ec8bb36b6102a07d2cb18b32f79bfe0b3980fd25d06cfdbb	
+16	left	main group	not replayed in full	unlisted	python -B outer.py 16	7118f957ae85ac8b630aacae7b931fcce1ca2dc81275fb62b780b61012c1b71f	
+17	left	main group	not replayed in full	unlisted	python -B outer.py 17	7118f957ae85ac8b630aacae7b931fcce1ca2dc81275fb62b780b61012c1b71f	
+18	left	main group	not replayed in full	unlisted	python -B outer.py 18	7118f957ae85ac8b630aacae7b931fcce1ca2dc81275fb62b780b61012c1b71f	
+19	influence5	main group	not replayed in full	unlisted	python -B outer.py 19	9211284eb8262aafd269dd123a5365d7d3525c2768b68eca08dc765a8521f692	
+20	influence5	main group	not replayed in full	unlisted	python -B outer.py 20	d0590fe086930c77b982fe61030ef8f82d31a1a8c3ee1323803d2c82b1e8e1ce	
+21	influence5	main group	not replayed in full	unlisted	python -B outer.py 21	cedca5291cb731b73017297de17fe44329012672625d82f8690caa484d0caecc	
+22	influence5	main group	not replayed in full	unlisted	python -B outer.py 22	e424dda8802b1ef365c136ff5bc457a39abf687d3567478bb8f456b4ed418704	
+23	influence5	main group	not replayed in full	unlisted	python -B outer.py 23	ea287d5f00e3b5305f539a13633e8a8a5693f4dd736b9853fa0074d2be73de52	
+24	influence5	main group	not replayed in full	unlisted	python -B outer.py 24	2eeddd02925d2c7ab9eb50611179d9759c01d1f6c60b05ae1dcec2c20460d7ac	
+25	influence5	main group	not replayed in full	unlisted	python -B outer.py 25	c6736a68c049ad9d3df0a672083f3c2fb6bb6a1c33753b4d55a788745fad9ba6	
+26	influence5	main group	all rows in two segments	unlisted	python -B outer.py 26	d10842a4a5fbb74f36535801380192f941682a78d661aac22731c588d2f4b0ff	23a5b1fae73787fd91f02853d0a9923c28e6176fce4705ea37d40eef32a8e78b
+27	influence5	main group	not replayed in full	unlisted	python -B outer.py 27	b97407b47e4927cddcdb207753984d73998781a04f152e0620dd6ac48883d99b	
+28	influence5	main group	not replayed in full	unlisted	python -B outer.py 28	5d6df44df302a26b88f808e352f155585649b93ca2014fa583ec9a2dff1264a3	
+29	influence5	main group	not replayed in full	unlisted	python -B outer.py 29	844dcd2056f62b94c8e56bb941bf77895a6288bf09810b57af22b9d70063cf2a	
+30	influence5	main group	not replayed in full	unlisted	python -B outer.py 30	cccf65d6563eab6f40d2f93d8f16b7c308fdd02ac8bf2edbe610853dd1ef0a85	
+31	influence5	main group	not replayed in full	unlisted	python -B outer.py 31	3e5c5c73307cad4945ce81a93fdd2bbc694b24fc3e5fafc54639fd565f340533	
+32	influence5	main group	not replayed in full	unlisted	python -B outer.py 32	338bf5a367190997476816a042238ad20def886c70da5c6daa79efa612b5206d	
+33	influence5	main group	not replayed in full	unlisted	python -B outer.py 33	2d89a06dddd439706de5f5e4b0c07c9a91d14005a40aa64a7458f7860c9c46b4	
+34	influence5	main group	not replayed in full	unlisted	python -B outer.py 34	89019724042f80b6c22506c7ec742c19caaf7647e7014480b7f36274a0bdab84	
+35	influence5	main group	not replayed in full	unlisted	python -B outer.py 35	be2cd72fd5ac39380a52d42e87651587adae4588b7c5f307bad6063274cd0484	
+36	influence5	main group	not replayed in full	unlisted	python -B outer.py 36	6e4cf80578fe18b76e1738e34b7c0e9d0f66e4525cf5432fb2f3c9e9e4222f2a	
+37	influence5	main group	not replayed in full	unlisted	python -B outer.py 37	84dc88269fafb7d66f045ef34fdf46c6d7e76dbf186c9001536bc45420febafa	
+38	low5	main group	not replayed in full	unlisted	python -B outer.py 38	35c9b71aad03246ed909306863a7ad67fad323308cc5b1bad5b5749a14f5e7b1	
+39	low5	main group	not replayed in full	unlisted	python -B outer.py 39	66c3e35ce4650cc3c041779ef48a29b9ae9ea3ffee683befd26eb7305784158d	
+40	low5	main group	not replayed in full	unlisted	python -B outer.py 40	a3725483ef04944b21837e5eead7f31ca741f078bc00a4670c7d711630dbc582	
+41	low5	main group	not replayed in full	unlisted	python -B outer.py 41	70a98735a3e96bbcdb4f8c58ac06b4e92781d99f96e044176e28de642e6e42fc	
+42	low5	main group	not replayed in full	unlisted	python -B outer.py 42	013703bc068d0d4d4f7a830fbbefe513777d5032d27e67f4a2bfdf0c6a766785	
+43	low5	main group	not replayed in full	unlisted	python -B outer.py 43	f23867927e919a6c37c6d47d1d1b42d2207a2431ea1fefd3ce67d8eb86e5ac43	
+44	low5	main group	not replayed in full	unlisted	python -B outer.py 44	92c0712094a582343c2cbe986b12292b4736b393ff761f5e63fd6070b80652dc	
+45	low5	main group	not replayed in full	unlisted	python -B outer.py 45	918b53e65f86b05217c25a127a6fb71c05ca46fb861290624215017026fc958e	
+46	low5	main group	not replayed in full	unlisted	python -B outer.py 46	7cfce2a94583bc11cbb75ae05c5940873e523e629844e0566f0be23ecd387474	
+47	low5	main group	not replayed in full	unlisted	python -B outer.py 47	a093e3a1fe6f6a33c4413139c3aea315756c953cc9bcd89f4cc93ab9585e49be	
+48	ends5	main group	not replayed in full	unlisted	python -B outer.py 48	5832aff3a2c4c80752b2ec3f3575ec7307c07ee1b0b224db4bccd75f4255922b	
+49	ends5	main group	not replayed in full	unlisted	python -B outer.py 49	7afa822e27c9a729341609438403a7a151f41337b1bad4b8c0a01ab75fde8065	
+50	ends5	main group	not replayed in full	unlisted	python -B outer.py 50	9520a628fb84278b52ae22d6a4b5ab70930a2fed366623a03dd5b67f2f536099	
+51	ends5	main group	full script	unlisted	python -B outer.py 51	daa80fa20fc4c0755346db45cdef5bb4e8cb7aac500d6cf4d287b626952d4f42	
+52	ends5	main group	full script	reported	python -B outer.py 52	7edf46613e8af4115495033ca120071de9c52ae58a4e5717413f12d005cc575e	
+53	ends5	main group	not replayed in full	unlisted	python -B outer.py 53	7930af7024c2f89b4c940a36ec6622e68860fad77cabeb7b94be59368f1c4ff9	
+54	ends5	main group	not replayed in full	unlisted	python -B outer.py 54	03262829218facf040a146f23d18b8403f7357287088e3ff8f0e0c705e00ee82	
+55	curves6	main group	not replayed in full	unlisted	python -B outer.py 55	07688d3dbf9ad4cfd5a8ebca130e5d62b8a4eee14289345d13c6da20fdbe5581	
+56	curves6	main group	not replayed in full	unlisted	python -B outer.py 56	58e2f7dfc7448e01cb62c7b16f016f58ef4ab9ca7ea4ac76933f8ef63a6f0bb7	
+57	heads	main group	not replayed in full	reported	python -B outer.py 57	a1f23f7f3f59e172c40b999a86808aa21f1b44b78824094940a9d6a0e29fb053	
+58	heads	main group	not replayed in full	reported	python -B outer.py 58	a6e1ee21ce1b3c18ee67729661e06f3e0cea75e566657003c7e9f4b0f87e036a	
+59	heads	main group	not replayed in full	reported	python -B outer.py 59	cfea6ce5dc21b495b8dd595b0e5883f6913dbab0c33174d4eef3134b74c0007d	
+60	heads	main group	not replayed in full	reported	python -B outer.py 60	0beab0133a09b2e2f919d8e10b3d215dbc761ae8e0be469dfb40a28fd1d48669	
+61	heads	main group	not replayed in full	reported	python -B outer.py 61	b4448b0c20cbd3db72f8b75a35bbb64589d6e181a2b6470964c2841bab74a47f	
+62	local6	main group	not replayed in full	reported	python -B outer.py 62	e9453984264e327aaa1e5f83c2423f4a22077e9bc925c3078d90680146721b28	
+63	local6	main group	not replayed in full	unlisted	python -B outer.py 63	e6469448b5665f0e39ba8ffa5252667e9a8306132804951d469abbedbc14a74d	
+64	local6	main group	not replayed in full	unlisted	python -B outer.py 64	a0777729a6e63cbc133502793ecd2665fe8f58cc4e178ca4775b0f36bc4649d6	
+65	local6	main group	not replayed in full	unlisted	python -B outer.py 65	fb9af612567b5c03e5c0cd1a275c85bc0c7469442182a894c2b840c57ecd6877	
+66	local6	main group	not replayed in full	unlisted	python -B outer.py 66	0141f51cb920fd2620e96a6ac56223fe739e0a60c4090c62b833db6d714a5b81	
+67	local6	main group	not replayed in full	unlisted	python -B outer.py 67	a3459c58e58e8ee3d257b7d03ea2c9ec6c22382519bc21aa2d1ce9b581645466	
+68	local6	main group	not replayed in full	unlisted	python -B outer.py 68	2ba200ba869cf6c96e802922150041f1d0b6a17eba7ad0dab47a2ad3cfb4e6f8	
+69	influence6	main group	all rows in two segments	unlisted	python -B outer.py 69	64b1a62ab0649c1de7e7cc8caabead920838699873ffb4888833292d9494f147	5fd3fff050daa90df88f4acddfc5a3f4700f71167a0c0882ff7fd0030949f0af
+70	influence6	main group	full script	unlisted	python -B outer.py 70	dbd1e1961684685fb24c65af08cc3f5ac0f17e4ff33bfc300220dbb9641c9f22	184e3195b315bd4770db08d306929259a880c9f0c5fc8412f62a1715dc1b7b88
+71	influence6	main group	all rows in two segments	unlisted	python -B outer.py 71	cb6217ce79bbb316a6a262c4e0bb6a05d73d327f0b290dfe1f02b36b6720f60d	977ef8ec3066e00fd3b73d0356dd4863e8634aa112bf135add9153ecd7103ca6
+72	low6	main group	joins only for this family	unlisted	python -B outer.py 72	f770582cf1c8c3ddd44a528664c95ef32e8859a2e4fe5461e0b84ef4c2cf9108	
+73	low6	main group	joins only for this family	unlisted	python -B outer.py 73	33b1a962f46cb2aaa6af1a8141c38c0ecfd0631383201467aee2b2b6301325fa	
+74	low6	main group	joins only for this family	unlisted	python -B outer.py 74	52d1f48d6b523cfb4fb417d5bce6d1e0c1365901a823171fdeecf74e491e8241	
+75	low6	main group	joins only for this family	unlisted	python -B outer.py 75	cc0673540732652cf1f0d48e360dbc8a60bbf489327ac07f75c74c9dc3c02774	
+76	low6	main group	joins only for this family	unlisted	python -B outer.py 76	e9bc3fd3ad28e9b7ac91651ed90951552676aee8c60469ea334477593c427ab7	
+77	curves6	main group	not replayed in full	reported	python -B outer.py 77	4f6f8286ec07afcae3afeade461bb2ab2a3bc2425c955d9e9baa8f90fb523ade	
+78	low6	main group	joins only for this family	unlisted	python -B outer.py 78	5a1617b966d44c95af3053378e363f6216a8759bd4462c30d6cc311e8b1859f2	
+79	curves6	main group	not replayed in full	reported	python -B outer.py 79	59bade6ef6bd4b78e9270977aa6b679a60a9470842ca06aed3a722446e75999d	
+80	right6	main group	not replayed in full	unlisted	python -B outer.py 80	dbcb6c668cf6abf801460140dd34ae539f804ce0ec7fa54392be5d8e337aad6e	
+81	right6	main group	not replayed in full	unlisted	python -B outer.py 81	f777d688c7a5ba4a73d496dd0ad73338e442f672a12ca02c73a92a8c2601d1ca	
+82	right6	main group	not replayed in full	unlisted	python -B outer.py 82	b5d4749f0a045dd7b1709f48ef669f93e865a78b7c9821e12b3e6d513500c07c	
+83	right6	main group	not replayed in full	unlisted	python -B outer.py 83	00911a98938a7343deca6b21ed1b475da6f9d754bffa41a39f07790b1ab34f7b	
+84	right6	main group	not replayed in full	unlisted	python -B outer.py 84	6ee076d3f966f0e96a31eef9861c9daacd5cbaacff7bb5f46d156fda00f713e9	
+85	right6	main group	not replayed in full	unlisted	python -B outer.py 85	5ab205f403ffa903aea8039156d92c41f65bb4bc58f7cd14e7b7abe0357a02c8	
+86	right6	main group	not replayed in full	unlisted	python -B outer.py 86	9c5a94a5580b6e95a9172a556a0b1f5ceecbc00465d2fc254dbef04da4ca25a1	
+87	edge	main group	scalar via validate.py	reported	python -B outer.py 87	ae4e45c19c1826971a8d553373e1145b4de79d3b5c0c9500aa16276ef5f0058f	
+88	mixture	additional	not replayed in full	unlisted	python -B outer.py 88	6fca3853a41ff7801550a3520e42c5ec1e8e9e1ce6cfb6cf54af08c2d21d0bef	
+89	mixture	additional	not replayed in full	unlisted	python -B outer.py 89	a1f368d30185f75525ba7da6ba6f67696423923f8927d3842babe24f8baf9f11	
+90	mixture	additional	not replayed in full	unlisted	python -B outer.py 90	998bc7ef49219b85743e4e3fea2ef6f006f9c2bed1d6a3f45dd3504fb958d44d	
+91	mixture	additional	not replayed in full	unlisted	python -B outer.py 91	747130d5db525b455bfafd259cb11ff34019a72e73f06072474f500aff915065	
+92	mixture	additional	not replayed in full	unlisted	python -B outer.py 92	5300c84ce4fd0ebaffb28035924dc46f6f9f8071019eef4faf5783b663ff86f4	
+93	mixture	additional	not replayed in full	unlisted	python -B outer.py 93	90eac8f480a8f2dc3b250d75b4ff3d3b469fb5b6ca26d631a875e860f41f77c8	
+94	mixture	shared arithmetic	full script	reported	python -B outer.py 94	ebcf031dde32d9d36bf12603148e76e581cecba2bf4e8e0862b658e5972421dc	
+95	central	main group	joins only for this family	unlisted	python -B outer.py 95	15fa3589b1ff038b7c15b2f313277f18eff0b1c4a40cd4ef9b3ea0ea9a8ad61a	
+96	central	main group	joins only for this family	unlisted	python -B outer.py 96	9d3a0e1eae4c0e7689639abaf71e64c50f2ae0b8e052d3f020a8fc4b56bf27e2	
+97	central	main group	joins only for this family	unlisted	python -B outer.py 97	1e87224eb85f2ddec897a071eeddff605555dea9eaf9ae8408a29dcb2e474b5a	
+98	central	main group	joins only for this family	unlisted	python -B outer.py 98	90aec4dd7ae351caf608583bbf119016476e206c8df593c42c50a921d12b1ffd	
+99	central	main group	joins only for this family	unlisted	python -B outer.py 99	eaa9cd26cf25a1ca47a737864bcbfe1a8b7a6521f1fbc7ca823220e37d2f82aa	
+100	central	main group	pilot 752-6150 and joins	unlisted	python -B outer.py 100	b9f5ee4649e590cd3bc2a12a6505e5f0d0dbda4a7be19a33016db43ae9a60b2a	
+101	central	main group	joins only for this family	unlisted	python -B outer.py 101	2ed8c14fe09bc3c84557058066d1ff7d46881bdd14620686321196785dbcfa11	
+102	central	main group	joins only for this family	unlisted	python -B outer.py 102	b1f08deb72d660e0e3274cade35c2599306cb23d6b6cc76056eb0b441901ac14	
+103	central	main group	joins only for this family	unlisted	python -B outer.py 103	fc3eb8645e0dd27be127bd5badbe912fee682e527cffe0cac43bcbe0a834c12d	
+104	central	main group	joins only for this family	unlisted	python -B outer.py 104	b151aefc24746e07b6d8b05a9aee8107f84c620f04f312bc38812d03619a1236	

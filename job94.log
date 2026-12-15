@@ -1,0 +1,9 @@
+>>> python -B threshold.py
+G threshold 1/1280000 128G 1/10000 D 1/12500 64G 1/20000
+out/G indices and positive derivative coefficients: 7 tables
+w <= .60: first positive H at 3495 x1e-4, lower x1e-14 100031866027
+w >= .60: subintervals 140 E >= eta >= 3/20
+coeff x 100000000000000 -19979916645509 608158731356797 95103499971330 17889233666905
+excess x 100000000000000 30083354491 8731356797 3499971330 9233666905
+covered all 8 caps, 119 boxes and [.60,.654]; min scalar x1e12 floored 2620814
+PASS assuming original spatial and S4 support certificates; no heavy replay

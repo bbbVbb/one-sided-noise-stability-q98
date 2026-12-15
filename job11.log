@@ -1,0 +1,2 @@
+>>> python -B Order98Round7/Round6/Round5/major/five/verify.py
+PASS Maj5 49/5, .225-.970 d<=1/16, leaves 615 gap * 10^13 at least 10118852

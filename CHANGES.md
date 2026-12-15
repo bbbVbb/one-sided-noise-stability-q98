@@ -1,28 +1,12 @@
-# One-sided power moments of Boolean noise through order 49/5
+# v1.0.4 changes from v1.0.3
 
-**Fangge Cui · revision v1.0.3 · 15 December 2026**
+The source SHA-256 was 4a5ae9be82826c01c1d3b7e1960d644d1b1230a0d5397554aa3daf14dece7f8b. The original Certificates.zip SHA-256 was 7d74515524ac82e3b20ab0c807a29bea1e1738d56a4ab57a3f5ecbce648d4fb1. All 1,377 files under the former Order98Round7 tree and all 11 original root programs and data files remain byte-identical. The inner extra/upstream.sha256 records these 1,388 hashes. The root instructions, guide and manifests were regenerated or revised. This revision uses no signature from an earlier release.
 
-## Changes from v1.0.2
+* Section 3 clarifies the derivative-sign exception near .93, the Low57 transition, and the early transport from jobs 51–52. Section 6 requires the same global minimum interval, function, anchor multiplier and source inequality throughout a transfer. Section 9 gives an explicit low-mass bound and separates the total fourth power from the residual moment used by an auxiliary support.
+* Appendix D derives the nonintegral local kernels. It covers the two source normalizations, both moment directions, exponential mixing, the common ordering after shifts, the saturated five-bit vertices, the harmonic support and the directed power enclosures.
+* Appendix E derives the residual price and adjacent norm controls, the sine-square and odd-energy entries, the joint lattice estimates .563 and .620, the separate .083 credit, the 1/16 stopping point and the Spread support. Current reference notes are included where the earlier programs named Main.md, Tone.md or Spread/Proof.md.
+* Appendix C and Dependencies.md identify the calculations outside the 104 numbered calls. New independent checks in extra cover lattice and left constants, joins, selected table covers and slice corners. The full list of completed runs and omissions is in RUNS.md.
 
-The assertion, equality cases, numerical parameters and original 104 jobs are unchanged. The revision supplies a proof needed in the first-influence reduction in Section 3. A bound through density .16 was insufficient to explain the different charges at densities from .15 to .25. Appendix B now gives the missing argument and its application to the two slices.
+The theorem, authorship and numerical acceptance conditions are unchanged. This revision includes no claim of priority or complete formal verification.
 
-* The .412 support is checked by `level()` in R5 `near/near10.py`. The support in R5 `near/ends/level.py` belongs to the .4285 calculation. The frequencies are 2.8 and 3.6 respectively.
-* Lemma 14 proves the .4285 bound, the two auxiliary bounds and the nine additional bounds. Its proof separates the two largest singleton coefficients, identifies the density of the complemented slice, proves the Gaussian replacement for the positive-part cubic and explains the corner tests.
-* The last part of Appendix B identifies the two first-level multiplier slots, their sign, how the density is chosen and the separate norm bound. The two lower-density bands of `aextra.py` suffice for .441 on the whole interval [.20,.21]. The remainder of the additional bounds is stated to make the full procedure and its range checkable.
-* The supplement adds `slice_check.py` and `slice_rows.tsv` and updates the explanatory files and manifest. Every pre-existing program, data table, job list and calculation input agrees byte for byte with v1.0.2. The proof uses no change to a price, threshold or acceptance test.
-
-## Reproducibility
-
-The original v1.0.2 files are identified by these SHA-256 digests.
-
-| File | SHA-256 |
-|---|---|
-| OneSided.tex | `d6b93385eee6dbfa02592f4d5066e6b14ea1c89b6ff1d25b223a3622978a4f2d` |
-| Certificates.zip | `df05ea959107489a2cc61c3821c757a6d42651b933235e28ff207898650208b1` |
-
-The new source is self-contained except for standard TeX packages. Compile `OneSided.tex` with a provisioned Tectonic cache. For the arithmetic extract the new `Certificates.zip` into an empty directory. Follow `README.md` there. In particular run `python -B slice_check.py` from the extracted root. It uses only the standard library, checks the three scalar calculations and reconstructs the inventory of 909 rows. `Derivations.md` explains the 799 conventional rows and 110 special tenth-moment intervals, including units and the treatment of coefficients vanishing at one endpoint.
-
-In this revision the earlier archive hashes and program identities were checked, the paper was compiled and the updated archive was checked after fresh extraction. The checks comprised `replay.py hash`, `outer.py list`, `slice_check.py`, `replay.py joins`, `validate.py` and `extensions.py`. The two angular labels in the 3.6 support used 15 and 27 translated subintervals. The first-level estimates used 8 auxiliary, 128 main and 180 additional corner checks. A separate calculation with rational Bernstein subdivision and different series truncations confirmed the slice inequalities.
-
-The new short checks verify the supporting inequalities and the stated domain accounting. Full spatial, spectral, tail and transfer calculations have their own hypotheses. No complete new run of all 104 jobs, end-to-end proof assistant theorem or external review is claimed.
-
+* The discussion of related work now cites [Vu Khac Ky, Section 1.3](https://arxiv.org/abs/2612.22557v1) for the reported higher-order comparisons. Neither comparison is an input to this proof.
